@@ -41,13 +41,15 @@
 ---
 
 ### 📊 GitHub Stats:
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=abhishekbh0476&show_icons=true&theme=tokyonight" />
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abhishekbh0476&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
-<p>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhishekbh0476&theme=tokyonight" />
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=abhishekbh0476&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ---
 

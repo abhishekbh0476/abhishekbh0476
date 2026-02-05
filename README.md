@@ -1,8 +1,8 @@
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-success?style=flat&logo=vercel)](https://portfolio-pote.vercel.app/)
 
 ![Profile views](https://komarev.com/ghpvc/?username=abhishekbh0476&color=blue)
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=CSE+Student;DSA+Enthusiast;AI+%7C+Blockchain+Developer;Always+Learning!)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-success?style=flat&logo=vercel)](https://portfolio-pote.vercel.app/)
 
 
 # Hi 👋, I'm ABHISHEK B H  

@@ -1,4 +1,8 @@
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-success?style=flat&logo=vercel)](https://portfolio-pote.vercel.app/)
+<p align="right">
+  <a href="https://portfolio-pote.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Live-success?style=flat&logo=vercel" />
+  </a>
+</p>
 
 ![Profile views](https://komarev.com/ghpvc/?username=abhishekbh0476&color=blue)
 

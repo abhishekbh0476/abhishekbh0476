@@ -72,15 +72,16 @@
 | # | Project | Category | Tech Stack | Links |
 |---|---------|----------|------------|-------|
 | 1 | 🧠 **CortexAI — Enterprise Knowledge Intelligence Platform** | Full Stack / AI | React 19, FastAPI, LangGraph, LangChain, Groq (Llama 3.3 70B), FAISS, fastembed, Supabase, JWT, SQLAlchemy 2.0, PyMuPDF | [🚀 Live](https://cortexai-bsbp-seven.vercel.app) · [GitHub](https://github.com/abhishekbh0476/CortexAI) |
-| 2 | 🗂️ **Complaint / Issue Reporting Application** | Full Stack | Node.js, Express.js, MongoDB, Socket.io, JWT, Multer | [GitHub](https://github.com/abhishekbh0476/Complaint-Issue-Reporting-App) |
-| 3 | 🔒 **SecureLife AI Insurance Management System** | Full Stack / AI | Spring Boot 3.2, React 18, MySQL, Stripe, JWT, OAuth2 | Private Repo |
-| 4 | 🤖 **NLP Contextual Question Answering System** | AI / NLP | Python, Flask, RoBERTa, spaCy, NLTK | [GitHub](https://github.com/abhishekbh0476/NLP-CONTEXTUAL-QUESTION-ANSWERING) |
-| 5 | ✅ **TaskFlow – Smart Task Reminder App** | Frontend | HTML, JavaScript, Tailwind CSS | [🚀 Live](https://taskflow-haib7o3bg-abhishek-b-hs-projects-ba695908.vercel.app/) · [GitHub](https://github.com/abhishekbh0476/taskflow) |
-| 6 | 🩺 **DiaSense – AI-Driven IoT Diabetes Prediction** | AI / ML + IoT | Python, Flask, ESP32, ML | [GitHub](https://github.com/abhishekbh0476/DiaSense) |
-| 7 | 🎵 **Music Playlist Application** | Python Application | Python | [GitHub](https://github.com/abhishekbh0476/Music-Playlist) |
-| 8 | 🎬 **Movie Success Prediction System** | Machine Learning | Python, Pandas, Scikit-learn | [GitHub](https://github.com/abhishekbh0476/Movie-Success-prediction) |
-| 9 | ⛓️ **ChainTrace – Blockchain Supply Chain** | Blockchain | Solidity, Web3.js, Truffle, Ganache | [GitHub](https://github.com/abhishekbh0476/ChainTrace) |
-| 10 | 🤟 **Sign Language Recognition System** | Deep Learning / CV | Python, CNN, OpenCV | [GitHub](https://github.com/abhishekbh0476/Sign-Language-Recogniton) |
+| 2 | 📧 **MailMind AI — Agentic Gmail Document Analyzer** | Full Stack / AI | Python, Flask, Groq AI, Gmail API, SQLAlchemy, PyMuPDF, python-docx, pandas, pytesseract | [GitHub](https://github.com/abhishekbh0476/MAIL-MIND-AI) |
+| 3 | 🗂️ **Complaint / Issue Reporting Application** | Full Stack | Node.js, Express.js, MongoDB, Socket.io, JWT, Multer | [GitHub](https://github.com/abhishekbh0476/Complaint-Issue-Reporting-App) |
+| 4 | 🔒 **SecureLife AI Insurance Management System** | Full Stack / AI | Spring Boot 3.2, React 18, MySQL, Stripe, JWT, OAuth2 | Private Repo |
+| 5 | 🤖 **NLP Contextual Question Answering System** | AI / NLP | Python, Flask, RoBERTa, spaCy, NLTK | [GitHub](https://github.com/abhishekbh0476/NLP-CONTEXTUAL-QUESTION-ANSWERING) |
+| 6 | ✅ **TaskFlow – Smart Task Reminder App** | Frontend | HTML, JavaScript, Tailwind CSS | [🚀 Live](https://taskflow-haib7o3bg-abhishek-b-hs-projects-ba695908.vercel.app/) · [GitHub](https://github.com/abhishekbh0476/taskflow) |
+| 7 | 🩺 **DiaSense – AI-Driven IoT Diabetes Prediction** | AI / ML + IoT | Python, Flask, ESP32, ML | [GitHub](https://github.com/abhishekbh0476/DiaSense) |
+| 8 | 🎵 **Music Playlist Application** | Python Application | Python | [GitHub](https://github.com/abhishekbh0476/Music-Playlist) |
+| 9 | 🎬 **Movie Success Prediction System** | Machine Learning | Python, Pandas, Scikit-learn | [GitHub](https://github.com/abhishekbh0476/Movie-Success-prediction) |
+| 10 | ⛓️ **ChainTrace – Blockchain Supply Chain** | Blockchain | Solidity, Web3.js, Truffle, Ganache | [GitHub](https://github.com/abhishekbh0476/ChainTrace) |
+| 11 | 🤟 **Sign Language Recognition System** | Deep Learning / CV | Python, CNN, OpenCV | [GitHub](https://github.com/abhishekbh0476/Sign-Language-Recogniton) |
 
 ---
 
@@ -88,42 +89,68 @@
 
 <details>
 <summary><b>🧠 CortexAI — Enterprise Knowledge Intelligence Platform</b></summary>
+
 <br>
+
 Production-grade RAG platform for enterprise knowledge management. Upload PDFs, DOCX, PPTX, XLSX and query them with natural language. Powered by a <b>7-node LangGraph multi-agent pipeline</b> (Planner → Context Manager → Query Rewriter → Retriever → Fact Validator → Citation → Response Generator) with anti-hallucination, SSE streaming, conversational memory, per-user FAISS indexes, JWT auth, and a full MUI dashboard.
 
 `React 19` `FastAPI` `LangGraph` `LangChain` `Groq (Llama 3.3 70B)` `FAISS` `fastembed` `Supabase PostgreSQL` `Supabase Storage` `JWT` `SQLAlchemy 2.0` `Alembic` `PyMuPDF`
+
+</details>
+
+<details>
+<summary><b>📧 MailMind AI — Agentic Gmail Document Analyzer</b></summary>
+
+<br>
+
+Intelligent email agent that automatically processes documents sent via Gmail. Features a <b>6-agent pipeline</b> (Email Agent → Document Agent → Question Agent → Analysis Agent → Verification Agent → Response Agent) with multi-format support (PDF, DOCX, XLSX, CSV, PNG, JPG, PPTX), smart chunking for large documents, hallucination prevention through claim verification, and automated professional email responses. Includes web dashboard, REST API, background worker with exponential retry logic, and deduplication via Message-ID tracking.
+
+`Python` `Flask` `Groq AI (Llama 3.3 70B)` `Gmail API` `IMAP/SMTP` `SQLAlchemy` `PyMuPDF` `python-docx` `pandas` `pytesseract` `pytest`
+
 </details>
 
 <details>
 <summary><b>🗂️ Complaint / Issue Reporting Application</b></summary>
+
 <br>
+
 Full-stack complaint management system with real-time WebSocket notifications, admin dashboard, file attachments, MongoDB Atlas integration, and role-based authentication.
 
 `Node.js` `Express.js` `MongoDB` `Socket.io` `JWT` `Multer`
+
 </details>
 
 <details>
 <summary><b>🔒 SecureLife AI Insurance Management System</b></summary>
+
 <br>
+
 AI-powered insurance platform with JWT auth, Google OAuth2, Stripe card & UPI QR payments, AI premium prediction, fraud detection, and analytics dashboard.
 
 `Spring Boot 3.2` `React 18` `MySQL` `Stripe` `JWT` `OAuth2`
+
 </details>
 
 <details>
 <summary><b>🩺 DiaSense – AI-Driven IoT Diabetes Prediction</b></summary>
+
 <br>
+
 IoT + ML system for real-time diabetes monitoring using ESP32 sensors, Flask backend, and a RAG-powered AI chatbot for personalized health insights.
 
 `Python` `Flask` `ESP32` `Machine Learning`
+
 </details>
 
 <details>
 <summary><b>⛓️ ChainTrace – Blockchain Supply Chain</b></summary>
+
 <br>
+
 Transparent and tamper-proof supply chain tracking system built on Ethereum blockchain with smart contracts.
 
 `Solidity` `Web3.js` `Truffle` `Ganache`
+
 </details>
 
 ---
